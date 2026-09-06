@@ -145,7 +145,7 @@
     <div>
     <div class="flex flex-wrap gap-2 mb-6">
       <span class="chip glass rounded-full px-3 py-1 text-secondary">● Available for Engagements</span>
-      <span class="chip glass rounded-full px-3 py-1 text-slate-400">1.4+ Years · Offensive Security</span>
+      <span class="chip glass rounded-full px-3 py-1 text-slate-400">2+ Years · Offensive Security</span>
     </div>
     <h1 class="font-display font-bold leading-[1.02] text-[clamp(38px,7vw,84px)]">
       CHANDRA<br><span class="gradient-text">PRAKASH</span>
@@ -172,11 +172,11 @@
 
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 lg:col-span-2 mt-4 max-w-3xl">
       <div class="glass glow-border rounded-lg p-4">
-        <div class="font-display font-bold text-2xl text-primary counter" data-target="70">0</div>
+        <div class="font-display font-bold text-2xl text-primary counter" data-target="80">0</div>
         <div class="chip text-slate-400 mt-1">Web Apps Tested</div>
       </div>
       <div class="glass glow-border rounded-lg p-4">
-        <div class="font-display font-bold text-2xl text-secondary counter" data-target="20">0</div>
+        <div class="font-display font-bold text-2xl text-secondary counter" data-target="50">0</div>
         <div class="chip text-slate-400 mt-1">Android Apps</div>
       </div>
       <div class="glass glow-border rounded-lg p-4">
@@ -184,7 +184,7 @@
         <div class="chip text-slate-400 mt-1">Vulns Reported</div>
       </div>
       <div class="glass glow-border rounded-lg p-4">
-        <div class="font-display font-bold text-2xl text-primary">1.4+</div>
+        <div class="font-display font-bold text-2xl text-primary">2+</div>
         <div class="chip text-slate-400 mt-1">Years Experience</div>
       </div>
     </div>
@@ -210,11 +210,11 @@
     <div class="glass glow-border-violet rounded-xl p-8">
       <div class="grid grid-cols-2 gap-6">
         <div>
-          <div class="font-display font-bold text-3xl gradient-text counter" data-target="70">0</div>
+          <div class="font-display font-bold text-3xl gradient-text counter" data-target="80">0</div>
           <div class="chip text-slate-400 mt-1">Web Applications Tested</div>
         </div>
         <div>
-          <div class="font-display font-bold text-3xl gradient-text counter" data-target="20">0</div>
+          <div class="font-display font-bold text-3xl gradient-text counter" data-target="50">0</div>
           <div class="chip text-slate-400 mt-1">Android Apps Assessed</div>
         </div>
         <div>
@@ -222,7 +222,7 @@
           <div class="chip text-slate-400 mt-1">Vulnerabilities Reported</div>
         </div>
         <div>
-          <div class="font-display font-bold text-3xl gradient-text">1.4+</div>
+          <div class="font-display font-bold text-3xl gradient-text">2+</div>
           <div class="chip text-slate-400 mt-1">Years in Offensive Security</div>
         </div>
       </div>
@@ -271,12 +271,12 @@
             <h3 class="font-display font-semibold text-xl">Offensive Security Researcher</h3>
             <span class="chip text-primary">APR 2025 — PRESENT</span>
           </div>
-          <p class="text-slate-400 text-sm mb-4">Michjosh Cyber Security · 1.4 years</p>
+          <p class="text-slate-400 text-sm mb-4">Michjosh Cyber Security · 1.6 years</p>
           <ul class="text-slate-400 text-sm space-y-2 list-disc list-inside">
             <li>Conducted VAPT assessments on web applications, mobile applications, and APIs using industry-standard security tools and methodologies</li>
             <li>Identified, validated, and documented security vulnerabilities, providing remediation recommendations through detailed security reports</li>
             <li>Researched emerging security threats, vulnerabilities, and attack techniques to support assessments and improve testing methodologies</li>
-            <li>Tested 70+ web applications, assessed 20+ Android applications, and reported 100+ vulnerabilities across client engagements</li>
+            <li>Tested 80+ web applications, assessed 50+ Android applications, and reported 100+ vulnerabilities across client engagements</li>
           </ul>
         </div>
       </div>
@@ -602,7 +602,7 @@ const skillObserver = new IntersectionObserver(entries=>{
 skillObserver.observe(skillsGrid);
 
 /* ---------- tools ---------- */
-const tools = ['Burp Suite','OWASP ZAP','MobSF','JADX','Frida','Objection','ADB','Drozer','Postman','Swagger','Nmap','Wireshark','Metasploit','Nessus','OpenVAS','Python','Claude','ChatGPT','MCP'];
+const tools = ['Burp Suite','OWASP ZAP','MobSF','JADX','Ghidra','Frida','Objection','ADB','Drozer','Postman','Swagger','Nmap','Wireshark','Metasploit','sqlmap','Nuclei','Nessus','OpenVAS','Python','MCP'];
 const toolsGrid = document.getElementById('toolsGrid');
 tools.forEach(t=>{
   const span = document.createElement('span');
@@ -614,10 +614,10 @@ tools.forEach(t=>{
 /* ---------- projects ---------- */
 const projects = [
   {tag:'Web', color:'primary', title:'Web Application Penetration Testing', objective:'Assess client-facing web apps for exploitable vulnerabilities against OWASP Top 10.', methodology:'Manual + tool-assisted testing of authentication, authorization, session management, and input validation.', tools:['Burp Suite','OWASP ZAP','Metasploit'], findings:['SQL Injection','XSS','Broken Access Control','Security Misconfig','Business Logic']},
-  {tag:'Mobile', color:'secondary', title:'Mobile Application Penetration Testing', objective:'Evaluate Android (and basic iOS) apps for insecure storage, transport, and configuration.', methodology:'Static and dynamic analysis of APKs, traffic interception, and runtime instrumentation.', tools:['MobSF','JADX','ADB','Frida'], findings:['Insecure Data Storage','Weak Transport Security','Config Weaknesses']},
+  {tag:'Mobile', color:'secondary', title:'Mobile Application Penetration Testing', objective:'Evaluate Android (and basic iOS) apps for insecure storage, transport, and configuration.', methodology:'Static and dynamic analysis of APKs, traffic interception, runtime instrumentation, reverse engineering, and binary patching.', tools:['MobSF','JADX','Ghidra','ADB','Frida'], findings:['Insecure Data Storage','Weak Transport Security','Config Weaknesses','Reverse Engineering','Binary Patching']},
   {tag:'API', color:'accent', title:'REST API Security Assessment', objective:'Test REST APIs for authentication, authorization, and input-handling flaws.', methodology:'Endpoint enumeration, auth/session testing, and misconfiguration checks via Postman collections.', tools:['Postman','Burp Suite','Swagger'], findings:['Broken AuthN/AuthZ','Rate Limiting Gaps','Input Validation Issues']},
   {tag:'AI + API', color:'primary', title:'AI-Assisted API Penetration Testing', objective:'Accelerate API security review using AI-assisted analysis of OpenAPI/Swagger specs.', methodology:'Claude-integrated workflow parsing API schemas and Postman collections to prioritise test cases.', tools:['Claude','MCP','Swagger','Postman'], findings:['Faster Endpoint Triage','Schema-Level Misconfig']},
-  {tag:'AI + Mobile', color:'secondary', title:'AI-Assisted Android Security Analysis', objective:'Speed up static/dynamic Android analysis with AI-assisted tooling.', methodology:'Claude integrated with JADX MCP, MobSF MCP, ADB MCP, and Frida MCP for guided analysis.', tools:['Claude','JADX MCP','MobSF MCP','Frida MCP'], findings:['Faster Static Triage','Runtime Behaviour Insights']},
+  {tag:'AI + Mobile', color:'secondary', title:'AI-Assisted Android Security Analysis', objective:'Speed up static/dynamic Android analysis with AI-assisted tooling.', methodology:'Claude integrated with JADX MCP, MobSF MCP, ADB MCP, Frida MCP, and Ghidra MCP for guided analysis.', tools:['Claude','JADX MCP','MobSF MCP','Frida MCP','Ghidra MCP'], findings:['Faster Static Triage','Runtime Behaviour Insights','Native Code Analysis']},
   {tag:'VA', color:'accent', title:'Vulnerability Assessment', objective:'Identify, evaluate, and prioritise vulnerabilities across client environments.', methodology:'Scanning, manual validation, risk scoring, and remediation-focused reporting.', tools:['Nessus','OpenVAS','Burp Suite'], findings:['Risk-Rated Findings','Remediation Roadmaps']},
 ];
 const projectsGrid = document.getElementById('projectsGrid');
@@ -641,7 +641,7 @@ projects.forEach(p=>{
 });
 
 /* ---------- core expertise ---------- */
-const expertise = ['OWASP Top 10','Authentication Testing','Authorization Testing','Business Logic Testing','SQL Injection','Cross-Site Scripting (XSS)','Security Misconfiguration','API Authentication','JWT Testing','Mobile Static Analysis','Mobile Dynamic Analysis','AI-Assisted Security Testing'];
+const expertise = ['OWASP Top 10','Authentication Testing','Authorization Testing','Business Logic Testing','SQL Injection','Cross-Site Scripting (XSS)','Security Misconfiguration','API Authentication','JWT Testing','Mobile Static Analysis','Mobile Dynamic Analysis','Reverse Engineering','Remote Code Execution','Binary Patching','AI-Assisted Security Testing'];
 const expertiseGrid = document.getElementById('expertiseGrid');
 expertise.forEach(t=>{
   const span = document.createElement('span');
@@ -651,17 +651,17 @@ expertise.forEach(t=>{
 });
 
 const aiCards = [
-  {icon:'sparkles', title:'Claude + MCP', desc:'AI-assisted analysis and reporting embedded directly into the testing workflow.'},
+  {icon:'sparkles', title:'Claude + MCP', desc:'AI-assisted analysis and reporting embedded directly into the testing workflow — from Burp Suite to Ghidra.'},
   {icon:'file-json', title:'Swagger/OpenAPI + AI', desc:'AI-guided endpoint triage from API specs and Postman collections.'},
   {icon:'shield-half', title:'Burp Suite + AI Workflow', desc:'AI-supported request analysis alongside manual Burp Suite testing.'},
-  {icon:'smartphone', title:'Mobile Analysis via MCP', desc:'JADX MCP, MobSF MCP, Frida MCP, and ADB MCP integrated for guided Android analysis.'},
+  {icon:'smartphone', title:'Mobile Analysis via MCP', desc:'JADX MCP, MobSF MCP, Frida MCP, ADB MCP, and Ghidra MCP integrated for guided Android analysis.'},
 ];
 
 const aiCardDetails = {
   'Claude + MCP': {
     heading: 'Claude + MCP: The Foundation of This Workflow',
     html: `
-      <p>MCP (Model Context Protocol) is the bridge that lets Claude AI directly operate real security tools — Burp Suite, Postman, MobSF, JADX, ADB, Frida, and recon tools — instead of just chatting about them or giving generic advice.</p>
+      <p>MCP (Model Context Protocol) is the bridge that lets Claude AI directly operate real security tools — Burp Suite, Postman, MobSF, JADX, Ghidra, ADB, Frida, and recon tools — instead of just chatting about them or giving generic advice.</p>
       <p>With MCP connected, I give Claude one detailed testing prompt and it plans the approach, runs the right tools in sequence, correlates the results across tools, and puts together a clear report: the bug, proof it's exploitable, its severity, and how to fix it.</p>
       <p>This is the same underlying approach behind the Web, API, and Mobile AI-assisted workflows below — Claude + MCP is what makes each of them possible.</p>
     `
@@ -669,69 +669,97 @@ const aiCardDetails = {
   'Swagger/OpenAPI + AI': {
     heading: 'Claude AI + MCP Can Power API Security Testing',
     html: `
-      <p>Testing an API for security bugs normally means switching between tools by hand — Postman to send requests and check responses, and Burp Suite to intercept traffic, replay requests, and look for weaknesses. Doing this manually for every endpoint, every auth flow, and every input field takes a long time and depends heavily on the tester remembering to check everything.</p>
-      <p>By connecting Postman and Burp Suite to Claude through MCP, Claude can operate both tools directly instead of just giving advice about them.</p>
+      <p>API penetration testing normally requires manually moving between Swagger/OpenAPI documentation, Postman, and Burp Suite. The tester has to understand hundreds of endpoints, create requests, check authentication and authorization, modify parameters, analyze responses, and document findings. Doing this manually can take significant time and may cause security checks to be missed.</p>
+      <p>By connecting Swagger/OpenAPI, Postman, and Burp Suite to Claude through MCP, Claude can act as an AI security-testing orchestrator. It can understand the API structure, create a testing plan, interact with testing tools, analyze responses, and correlate results.</p>
       <p><strong>How it works:</strong></p>
       <ol class="list-decimal">
-        <li><strong>Postman MCP</strong> — Claude sends API requests (GET, POST, PUT, DELETE), reads responses, and tests things like authentication tokens, input validation, and parameter tampering — automatically working through the whole collection of endpoints.</li>
-        <li><strong>Burp Suite MCP</strong> — Claude uses Burp's proxy to intercept live traffic, replay requests with modified data (like SQL injection or broken access control tests), and check things like session handling, rate limiting, and how the API responds to unexpected input.</li>
-        <li><strong>Claude correlates both</strong> — If Postman shows an endpoint accepts a manipulated user ID, Claude can confirm through Burp whether that actually lets you access someone else's data (a real broken access control bug, not just a theory).</li>
+        <li><strong>Swagger/OpenAPI + MCP</strong> — Claude receives the complete API definition, including endpoints, HTTP methods, parameters, request bodies, authentication mechanisms, and response schemas. This gives Claude a structured map of the API before testing begins.</li>
+        <li><strong>Claude AI — Analysis &amp; Test Planning</strong> — Claude analyzes the API and identifies security checks for each endpoint, such as authentication, authorization, input validation, sensitive-data exposure, rate limiting, and business-logic issues.</li>
+        <li><strong>Postman MCP — API Testing</strong> — Claude can use the connected Postman capabilities to work with API requests and responses, test different authorized inputs, and analyze how endpoints behave.</li>
+        <li><strong>Burp Suite MCP — Deep Validation</strong> — Claude can use Burp capabilities to inspect, replay, and modify requests and compare responses during authorized testing.</li>
+        <li><strong>Claude Correlates the Results</strong> — Claude combines the OpenAPI definition, Postman results, and Burp traffic to determine whether a suspected issue is actually supported by evidence.</li>
+        <li><strong>Human Validation</strong> — The security tester reviews and confirms the finding before it is reported, ensuring that the result is accurate and within the authorized testing scope.</li>
       </ol>
-      <p><strong>What Claude checks, working through both tools together:</strong></p>
+      <p><strong>What Claude can help check:</strong></p>
       <ul class="list-disc">
-        <li>Broken authentication and weak tokens</li>
-        <li>Broken object-level authorization (accessing other users' data)</li>
-        <li>Excessive data exposure in responses</li>
+        <li>Broken authentication</li>
+        <li>Broken object-level authorization (BOLA/IDOR)</li>
+        <li>Broken function-level authorization</li>
+        <li>Excessive data exposure</li>
         <li>Missing rate limiting</li>
-        <li>Mass assignment issues</li>
-        <li>Injection flaws (SQL, NoSQL, command injection)</li>
-        <li>Improper error handling that leaks info</li>
-        <li>Security misconfigurations (CORS, headers, verbose errors)</li>
+        <li>Mass assignment</li>
+        <li>Injection vulnerabilities</li>
+        <li>Improper input validation</li>
+        <li>JWT/authentication weaknesses</li>
+        <li>Sensitive information leakage</li>
+        <li>Security misconfigurations</li>
+        <li>Improper error handling</li>
+        <li>Business-logic weaknesses</li>
       </ul>
-      <p><strong>Result:</strong> Claude runs through the full checklist consistently on every endpoint, catches issues a rushed manual pass might miss, and puts together a clear report — the bug, proof it works, how serious it is, and how to fix it.</p>
+      <p><strong>Result:</strong> Claude systematically analyzes every API endpoint using Swagger/OpenAPI, coordinates testing through Postman and Burp Suite, correlates the results, identifies potential vulnerabilities, and helps produce a clear report — the vulnerability, evidence, impact, severity, and remediation.</p>
     `
   },
   'Burp Suite + AI Workflow': {
     heading: 'Claude AI + MCP Can Power Web Application Penetration Testing',
     html: `
-      <p>Testing a website for security bugs normally means juggling several tools by hand — Burp Suite to intercept and manipulate traffic, a browser to click through the app, Nmap or similar tools to scan the server, and a lot of manual note-taking to keep track of what's been checked. It's slow, and consistency depends entirely on the tester's memory and patience.</p>
-      <p>By connecting these tools to Claude through MCP, Claude can operate them directly instead of just suggesting what to try.</p>
+      <p>Testing a web application for security issues normally means switching between several tools — Burp Suite to intercept and analyze traffic, a browser to navigate the application, Nmap and other reconnaissance tools to identify exposed services, and manual note-taking to track testing and findings. This can be time-consuming, and consistency depends heavily on the tester.</p>
+      <p>By connecting authorized security-testing tools to Claude through MCP (Model Context Protocol), Claude can interact with those tools through their exposed capabilities instead of only suggesting commands or testing ideas.</p>
       <p><strong>How it works:</strong></p>
       <ol class="list-decimal">
-        <li><strong>Burp Suite MCP</strong> — Claude intercepts and inspects every request the app makes, then replays and tampers with them to test for things like injection flaws, broken authentication, and access control issues.</li>
-        <li><strong>Browser MCP</strong> — Claude navigates the actual website like a real user, filling in forms, clicking links, logging in, and exploring hidden pages or hidden functionality.</li>
-        <li><strong>Recon MCP (Nmap/Subdomain tools)</strong> — Claude scans the server and domain for open ports, exposed services, forgotten subdomains, and outdated software versions.</li>
-        <li><strong>Claude correlates all of it</strong> — For example, if recon finds an old admin subdomain, Claude checks through the browser and Burp whether it's actually reachable and exploitable, not just theoretically risky.</li>
+        <li><strong>Burp Suite / HTTP MCP</strong> — Claude can analyze HTTP requests and responses and, where the connected MCP exposes the required capabilities, modify and replay requests to help test for issues such as injection, authentication, and authorization weaknesses.</li>
+        <li><strong>Browser MCP</strong> — Claude can interact with an authorized web application through a browser, following links, filling forms, navigating workflows, and testing application functionality.</li>
+        <li><strong>Recon MCP (Nmap / subdomain tools)</strong> — Claude can use connected reconnaissance tools to identify authorized hosts, open ports, services, subdomains, and other attack-surface information.</li>
+        <li><strong>Claude correlates the results</strong> — Claude can combine information from multiple tools. For example, if reconnaissance identifies an administration subdomain, Claude can use the browser and HTTP-testing tools to investigate whether the application is actually accessible and whether there is a security issue.</li>
       </ol>
-      <p><strong>What Claude checks, working through the OWASP Top 10 style checklist:</strong></p>
+      <p><strong>What Claude can help assess, following an OWASP-style checklist:</strong></p>
       <ul class="list-disc">
-        <li>SQL injection and other injection flaws</li>
-        <li>Broken authentication and session management</li>
+        <li>Injection vulnerabilities, including SQL injection</li>
+        <li>Authentication and session-management weaknesses</li>
         <li>Cross-Site Scripting (XSS)</li>
-        <li>Broken access control (viewing/editing other users' data)</li>
-        <li>Security misconfigurations (headers, CORS, verbose errors)</li>
-        <li>Sensitive data exposure (API keys, tokens in source/responses)</li>
-        <li>Server-Side Request Forgery (SSRF)</li>
-        <li>File upload vulnerabilities</li>
-        <li>Insecure direct object references (IDOR)</li>
-        <li>Outdated components with known vulnerabilities</li>
+        <li>Broken access control and IDOR</li>
+        <li>Security misconfigurations</li>
+        <li>CORS and security-header issues</li>
+        <li>Sensitive information exposure</li>
+        <li>SSRF</li>
+        <li>File-upload security issues</li>
+        <li>Vulnerable or outdated components</li>
+        <li>API authentication and authorization issues</li>
       </ul>
-      <p><strong>Result:</strong> What normally takes days of manual clicking and testing gets done consistently and quickly, with every finding backed by real proof — the request, the response, and how it was exploited — plus a fix recommendation for each one.</p>
+      <p><strong>Result:</strong> Claude can help make the testing process more consistent by coordinating reconnaissance, application exploration, HTTP analysis, evidence collection, and reporting. Instead of simply listing potential vulnerabilities, the workflow can correlate tool results and produce structured findings containing the affected endpoint, relevant request/response evidence, impact, severity, and remediation recommendations.</p>
     `
   },
   'Mobile Analysis via MCP': {
     heading: 'Claude AI + MCP for Android App Security Testing',
     html: `
-      <p>Normally, testing an Android app for security bugs means using many different tools one by one — MobSF for scanning, JADX for reading the app's code, ADB for checking the device, and Frida for testing things live while the app runs. Doing all this manually takes 3–5 days per app, and it's easy to miss something.</p>
-      <p>I connected all four of these tools directly to Claude AI using something called MCP (Model Context Protocol). Think of MCP as a bridge that lets Claude actually operate these tools itself, instead of just chatting about them.</p>
-      <p>Now, give Claude one detailed prompt, and it:</p>
+      <p>Normally, testing an Android app for security vulnerabilities means switching between several tools — MobSF for automated security analysis, JADX and Ghidra for reverse engineering and code analysis, ADB for interacting with the Android device, and Frida/Objection for runtime testing. Doing all of this manually can be time-consuming, and it is easy to miss connections between findings from different tools.</p>
+      <p>By connecting these tools to Claude AI through MCP (Model Context Protocol), Claude can coordinate the tools and combine their results instead of treating each tool as a separate step.</p>
+      <p><strong>How it works:</strong></p>
       <ol class="list-decimal">
-        <li>Scans the app for risky settings and hidden secrets (MobSF)</li>
-        <li>Reads the app's actual code to understand how it works (JADX)</li>
-        <li>Checks the real device — files, storage, logs (ADB)</li>
-        <li>Tests the app live to confirm bugs are truly exploitable (Frida)</li>
+        <li><strong>MobSF MCP — Automated Security Analysis</strong> — Claude can use MobSF to analyze the APK for insecure configurations, exported components, permissions, hardcoded secrets, insecure storage, weak cryptographic usage, and other potential security issues.</li>
+        <li><strong>JADX MCP — Java/DEX Code Analysis</strong> — Claude can inspect the decompiled application code to understand authentication logic, API communication, data handling, security controls, and potentially vulnerable code paths.</li>
+        <li><strong>Ghidra MCP — Native Code / Reverse Engineering</strong> — When the application contains native libraries such as <code>.so</code> files, Claude can use Ghidra to analyze native code and investigate security-sensitive functions, JNI interactions, and native implementations.</li>
+        <li><strong>ADB MCP — Device and Application Analysis</strong> — Claude can interact with an authorized Android test device to inspect application state, files, permissions, logs, package information, and other runtime artifacts.</li>
+        <li><strong>Frida + Objection MCP — Runtime Analysis</strong> — Claude can use the connected runtime-testing capabilities to observe application behavior and validate security controls while the application is running, such as authentication logic, certificate-validation behavior, and sensitive method execution.</li>
+        <li><strong>Claude correlates everything</strong> — This is where the workflow becomes powerful. Claude can connect findings from static analysis, reverse engineering, device analysis, and runtime testing.</li>
       </ol>
-      <p>Claude then combines everything into one report — what the bug is, proof it exists, how bad it is, and how to fix it.</p>
+      <p><strong>What Claude can help assess:</strong></p>
+      <ul class="list-disc">
+        <li>Insecure Android configuration</li>
+        <li>Exported activities, services, receivers, and providers</li>
+        <li>Insecure data storage</li>
+        <li>Hardcoded secrets and sensitive information</li>
+        <li>Weak cryptographic implementations</li>
+        <li>Authentication and authorization weaknesses</li>
+        <li>Insecure API communication</li>
+        <li>Certificate-validation and TLS-related security controls</li>
+        <li>WebView security issues</li>
+        <li>Intent and IPC security</li>
+        <li>Sensitive information exposure</li>
+        <li>Native-code security issues</li>
+        <li>Root/debugging/security-control checks</li>
+        <li>Runtime security behavior</li>
+      </ul>
+      <p><strong>Result:</strong> Claude acts as an AI security-testing orchestrator, coordinating static analysis, reverse engineering, device analysis, and runtime testing through MCP. It can correlate findings across MobSF, JADX, Ghidra, ADB, Frida, and Objection, helping produce a structured report containing the vulnerability, affected component or code path, supporting evidence, impact, severity, and remediation recommendation.</p>
     `
   }
 };
